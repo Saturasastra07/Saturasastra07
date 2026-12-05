@@ -12,12 +12,12 @@ Nanti tau sendiri...
   <a href="https://www.ruby-lang.org/" title="Ruby"><img src="https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white" alt="Ruby" title="Ruby"/></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" title="JavaScript"/></a>
   <a href="https://www.php.net/" title="PHP"><img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" title="PHP"/></a>
-  <a href="https://www.python.org/" title="Python"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" title="Python"/></a>
+  <a href="https://www.python.org/" title="Python"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python" title="Python"/></a>
   <a href="https://isocpp.org/" title="C++"><img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" title="C++"/></a>
   <a href="https://dart.dev/" title="Dart"><img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" title="Dart"/></a>
   <a href="https://dev.java/" title="Java"><img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" title="Java"/></a>
   <a href="https://www.rust-lang.org/" title="Rust"><img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" title="Rust"/></a>
-  <a href="https://react.dev/" title="React"><img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" title="React"/></a>
+  <a href="https://react.dev/" title="React"><img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" title="React"/></a>
   <a href="https://vuejs.org/" title="Vue.js"><img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue.js" title="Vue.js"/></a>
   <a href="https://tailwindcss.com/" title="Tailwind CSS"><img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" title="Tailwind CSS"/></a>
   <a href="https://www.chartjs.org/" title="Chart.js"><img src="https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white" alt="Chart.js" title="Chart.js"/></a>
@@ -38,7 +38,7 @@ Nanti tau sendiri...
   <a href="https://www.mysql.com/" title="MySQL"><img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" title="MySQL"/></a>
   <a href="https://www.postgresql.org/" title="PostgreSQL"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" title="PostgreSQL"/></a>
   <a href="https://redis.io/" title="Redis"><img src="https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" title="Redis"/></a>
-  <a href="https://firebase.google.com/" title="Firebase"><img src="https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase" title="Firebase"/></a>
+  <a href="https://firebase.google.com/" title="Firebase"><img src="https://img.shields.io/badge/Firebase-FF9100?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase" title="Firebase"/></a>
   <a href="https://cloud.google.com/" title="Google Cloud"><img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" title="Google Cloud"/></a>
   <a href="https://www.cloudflare.com/" title="Cloudflare"><img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" title="Cloudflare"/></a>
   <a href="https://nginx.org/" title="NGINX"><img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" title="NGINX"/></a>
@@ -50,7 +50,7 @@ Nanti tau sendiri...
   <a href="https://github.com/" title="GitHub"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" title="GitHub"/></a>
   <a href="https://github.com/features/actions" title="GitHub Actions"><img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" title="GitHub Actions"/></a>
   <a href="https://www.postman.com/" title="Postman"><img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" title="Postman"/></a>
-  <a href="https://www.heidisql.com/" title="HeidiSQL"><img src="https://img.shields.io/badge/HeidiSQL-009639?style=for-the-badge" alt="HeidiSQL" title="HeidiSQL"/></a>
+  <a href="https://www.heidisql.com/" title="HeidiSQL"><img src="https://img.shields.io/badge/HeidiSQL-4E9A06?style=for-the-badge" alt="HeidiSQL" title="HeidiSQL"/></a>
   <a href="https://laragon.org/" title="Laragon"><img src="https://img.shields.io/badge/Laragon-0E83CD?style=for-the-badge&logo=laragon&logoColor=white" alt="Laragon" title="Laragon"/></a>
   <a href="https://code.visualstudio.com/" title="Visual Studio Code"><img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" title="Visual Studio Code"/></a>
   <a href="https://www.figma.com/" title="Figma"><img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" title="Figma"/></a>
