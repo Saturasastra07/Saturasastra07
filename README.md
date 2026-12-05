@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Satura</h1>
+<h1 align="center">Satura Sastra Dinata</h1>
 <h3 align="center">Full-Stack Engineer | AI Solutions &amp; Web Systems</h3>
 
 Nanti tau sendiri...
