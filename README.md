@@ -17,6 +17,7 @@ Nanti tau sendiri...
   <a href="https://dart.dev/" title="Dart"><img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" title="Dart"/></a>
   <a href="https://dev.java/" title="Java"><img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" title="Java"/></a>
   <a href="https://www.rust-lang.org/" title="Rust"><img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" title="Rust"/></a>
+  <a href="https://www.latex-project.org/" title="LaTeX"><img src="https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white" alt="LaTeX" title="LaTeX"/></a>
   <a href="https://react.dev/" title="React"><img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" title="React"/></a>
   <a href="https://vuejs.org/" title="Vue.js"><img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue.js" title="Vue.js"/></a>
   <a href="https://tailwindcss.com/" title="Tailwind CSS"><img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" title="Tailwind CSS"/></a>
@@ -30,6 +31,7 @@ Nanti tau sendiri...
   <a href="https://laravel.com/" title="Laravel"><img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" title="Laravel"/></a>
   <a href="https://nodejs.org/" title="Node.js"><img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" title="Node.js"/></a>
   <a href="https://fastapi.tiangolo.com/" title="FastAPI"><img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" title="FastAPI"/></a>
+  <a href="https://rubyonrails.org/" title="Ruby on Rails"><img src="https://img.shields.io/badge/Ruby%20on%20Rails-D30001?style=for-the-badge&logo=rubyonrails&logoColor=white" alt="Ruby on Rails" title="Ruby on Rails"/></a>
   <a href="https://graphql.org/" title="GraphQL"><img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" alt="GraphQL" title="GraphQL"/></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API" title="WebSocket API"><img src="https://img.shields.io/badge/WebSocket-010101?style=for-the-badge" alt="WebSocket" title="WebSocket API"/></a>
   <a href="https://jwt.io/" title="JSON Web Tokens (JWT)"><img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=D63AFF" alt="JWT" title="JSON Web Tokens (JWT)"/></a>
@@ -40,6 +42,7 @@ Nanti tau sendiri...
   <a href="https://redis.io/" title="Redis"><img src="https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" title="Redis"/></a>
   <a href="https://firebase.google.com/" title="Firebase"><img src="https://img.shields.io/badge/Firebase-FF9100?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase" title="Firebase"/></a>
   <a href="https://cloud.google.com/" title="Google Cloud"><img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" title="Google Cloud"/></a>
+  <a href="https://aiven.io/" title="Aiven"><img src="https://img.shields.io/badge/Aiven-E41A4A?style=for-the-badge" alt="Aiven" title="Aiven"/></a>
   <a href="https://www.cloudflare.com/" title="Cloudflare"><img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" title="Cloudflare"/></a>
   <a href="https://nginx.org/" title="NGINX"><img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" title="NGINX"/></a>
   <a href="https://railway.com/" title="Railway"><img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white" alt="Railway" title="Railway"/></a>
